@@ -51,6 +51,7 @@ emojiList = [
     ["😮‍💨", "face exhaling"],
     ["🤥", "lying face"],
     ["🫨", "shaking face"],
+    ["🫪", "distorted fisheye lens face"],
     ["😌", "relieved face"],
     ["😔", "pensive face"],
     ["😪", "sleepy face"],
